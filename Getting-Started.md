@@ -1,1 +1,1 @@
-Welcome to the lyricalmap wiki!
+Create a GitHub account
