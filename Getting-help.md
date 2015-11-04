@@ -1,11 +1,12 @@
 Need extra help with your project site? You can visit one of these locations to get help with your GitHub repo; encoding your text, map points, or images; or submitting your finished site:
 
-### Powell Library - ask for Doug, Renee, or Simon
+#### Powell Library - ask for Doug, Renee, or Simon
 Hours:
 
-### Young Research Library - ask for Andy, Gina, Dvorah
+#### Young Research Library - ask for Andy, Gina, Dvorah
 Hours:
 
-### Center for Digital Humanities (CDH), 1041 Public Affairs Building - ask for Dawn
-Hours: 
+#### Center for Digital Humanities (CDH), 1041 Public Affairs Building 
+(ask for Dawn)
+_Hours: _
 Thursday, Nov. 19, 12:30-2:00
