@@ -1,8 +1,8 @@
-Welcome to the "Los Angeles: the City and the Library" wiki!
+### Welcome to the "Los Angeles: the City and the Library" wiki!
 
 Here you will find step-by-step instructions for your assignment.
 
-Due dates:
+**Due dates:**
 
 Thursday, Nov. 12
 * Upload images to Google Drive
