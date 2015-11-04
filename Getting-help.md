@@ -9,6 +9,6 @@ Hours:
 #### Center for Digital Humanities (CDH), 1041 Public Affairs Building 
 (ask for Dawn)
 
-_Hours: _
+_Hours:_
 
 Thursday, Nov. 19, 12:30-2:00
