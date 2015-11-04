@@ -5,3 +5,7 @@ Hours:
 
 ### Young Research Library - ask for Andy, Gina, Dvorah
 Hours:
+
+### Center for Digital Humanities (CDH), 1041 Public Affairs Building - ask for Dawn
+Hours: 
+Thursday, Nov. 19, 12:30-2:00
