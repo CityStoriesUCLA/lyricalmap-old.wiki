@@ -3,7 +3,7 @@ Need extra help with your project site? You can visit one of these locations bet
 #### Powell Library (Room 220) - ask for Doug, Renee, or Simon
 Hours:
 
-Renee- 3pm-5pm; various times in the morning. Stop by and see if I'm here!
+Renee- November 18th-23rd: 3pm-5pm; various times in the morning. Stop by and see if I'm here!
 
 #### YRL, Lower level A Reference Area - ask for Andy, Gina, or Dvorah
 Hours: 
