@@ -37,4 +37,4 @@ Hours:
 (ask for Dawn)
 
 _Hours:_
-Thursday, Nov. 19, 12:30-2:00
+**Thursday, Nov. 19, 12:30-2:00**
