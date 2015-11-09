@@ -3,8 +3,8 @@ Need extra help with your project site? You can visit one of these locations to 
 #### Powell Library - ask for Doug, Renee, or Simon
 Hours:
 
-#### Young Research Library - ask for Andy, Gina, Dvorah
-Hours:
+#### Young Research Library, Lower level A Reference Area - ask for Andy, Gina, or Dvorah
+Hours: 
 
 #### Center for Digital Humanities (CDH), 1041 Public Affairs Building 
 (ask for Dawn)
