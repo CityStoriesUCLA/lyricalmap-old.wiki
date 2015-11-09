@@ -1,7 +1,9 @@
 Need extra help with your project site? You can visit one of these locations between **Monday, November 16** and **Wednesday, November 25** to get help with your GitHub repository; encoding your text, map points, or images; or submitting your finished site:
 
-#### Powell Library - ask for Doug, Renee, or Simon
+#### Powell Library (Room 220) - ask for Doug, Renee, or Simon
 Hours:
+
+Renee- 3pm-5pm
 
 #### YRL, Lower level A Reference Area - ask for Andy, Gina, or Dvorah
 Hours: 
