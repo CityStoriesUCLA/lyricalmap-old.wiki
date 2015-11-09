@@ -4,6 +4,7 @@ Need extra help with your project site? You can visit one of these locations bet
 Hours:
 
 Renee- November 18th-23rd: 3pm-5pm; various times in the morning. Stop by and see if I'm here!
+Simon - Nov. 18 (3-4pm), Nov. 20 (3-4pm), Nov. 23 (11-12pm), Nov. 24 (11-12pm), Nov. 25 (11-12pm) 
 
 #### YRL, Lower level A Reference Area - ask for Andy, Gina, or Dvorah
 Hours: 
