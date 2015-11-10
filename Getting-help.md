@@ -15,9 +15,6 @@ _Hours:_
 **Fri. November 20:**
 * 3:00-5:00 pm (Renee)
 
-**Sat. & Sun. November 21 & 22:**
-* 3:00-5:00 pm (Renee)
-
 **Mon. November 23:**
 * 11:00-12:00 pm (Simon)
 * 3:00-5:00 pm (Renee)
