@@ -14,7 +14,7 @@ _Monday, Nov. 16 (before coming to class!)_
 * Gather map marker info ([more...](https://github.com/kirschbombe/lyricalmap/wiki/1.-Before-you-come-to-class#prepare-the-information-for-your-map-marker))
 
 _Wednesday, Nov. 18 (before coming to class)_
-* Finished article stub (if you didn't finish it in class) ([more...](https://github.com/kirschbombe/lyricalmap/wiki/3.-Creating-your-article-stub))
+* Finished article stub (if you didn't finish it in class) ([more...](https://github.com/kirschbombe/lyricalmap/wiki/5.-Completing-the-article-template))
 
 _Friday, Nov. 27_
 * Add annotation text to your article ([more...](https://github.com/kirschbombe/lyricalmap/wiki/5.-Completing-the-article-template#the-article-body))
