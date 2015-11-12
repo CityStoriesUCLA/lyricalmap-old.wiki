@@ -1,3 +1,3 @@
-Ampersand "&" -- use `&amp;'
+Ampersand "&" -- use `&amp;`
 
 Italics -- use `<hi rend="italic"></hi>`
