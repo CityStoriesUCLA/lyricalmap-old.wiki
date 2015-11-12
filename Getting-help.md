@@ -26,11 +26,15 @@ _Hours:_
 * 10:00-11:00 am (Doug)
 * 11:00-12:00 pm (Simon)
 
-#### YRL, Lower level A Reference Area - ask for Andy, Gina, or Dvorah
+#### YRL, Lower level A Reference Area - ask for Andy or Dvorah
 Hours: 
+Mon. November 16:
+* 11:00-2:00 (Dvorah)
 
-#### Center for Digital Humanities (CDH), 1041 Public Affairs Building 
-(ask for Dawn)
+Wed. November 18:
+* 11:00-3:00 (Dvorah)
 
-_Hours:_
-**Thursday, Nov. 19, 12:30-2:00**
+Mon. November 23:
+* 11:00-2:00 (Dvorah)
+
+#### YRL, (pod) - ask for Gina or Alejandra
