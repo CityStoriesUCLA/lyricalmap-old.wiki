@@ -28,16 +28,18 @@ _Hours:_
 
 #### YRL, Lower level A Reference Area - ask for Andy or Dvorah
 _Hours:_ 
-Mon. November 16:
+
+**Mon. November 16:**
 * 11:00-2:00 (Dvorah)
 
-Wed. November 18:
+**Wed. November 18:**
 * 11:00-3:00 (Dvorah)
 
-Mon. November 23:
+**Mon. November 23:**
 * 11:00-2:00 (Dvorah)
 
 #### YRL, Research Commons, Pod G09 - ask for Gina or Alejandra
 _Hours:_
-Thurs. November 19:
+
+**Thurs. November 19:**
 * 12:30-3:00 (Gina & Alejandra)
