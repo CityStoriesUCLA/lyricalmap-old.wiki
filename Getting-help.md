@@ -32,8 +32,14 @@ _Hours:_
 **Mon. November 16:**
 * 11:00-2:00 (Dvorah)
 
+**Tuesday November 17:**
+* 3:00-5:00 (Andy)
+
 **Wed. November 18:**
 * 11:00-3:00 (Dvorah)
+
+**Friday November 20**
+* 2:00-4:00 * (Andy)
 
 **Mon. November 23:**
 * 11:00-2:00 (Dvorah)
