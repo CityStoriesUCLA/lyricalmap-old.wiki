@@ -49,3 +49,9 @@ _Hours:_
 
 **Thurs. November 19:**
 * 12:30-3:00 (Gina & Alejandra)
+
+#### Center for Digital Humanities (CDH), 1041 Public Affairs Bldg. - ask for Dawn
+_Hours:_
+
+**Thurs. November 19:**
+* 12:30-2:00 (Dawn)
