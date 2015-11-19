@@ -44,11 +44,11 @@ _Hours:_
 **Mon. November 23:**
 * 11:00-2:00 (Dvorah)
 
-#### YRL, Research Commons, Pod G09 - ask for Gina or Alejandra
+#### YRL, Research Commons, Pod R17 - ask for Gina or Alejandra
 _Hours:_
 
 **Thurs. November 19:**
-* 12:30-3:00 (Gina & Alejandra)
+* 1:00-3:00 (Gina & Alejandra)
 
 #### Center for Digital Humanities (CDH), 1041 Public Affairs Bldg. - ask for Dawn
 _Hours:_
