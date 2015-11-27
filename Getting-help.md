@@ -1,5 +1,7 @@
 Need extra help with your project site? You can visit one of these locations between **Monday, November 16** and **Wednesday, November 25** to get help with your GitHub repository; encoding your text, map points, or images; or submitting your finished site:
 
+(or send a message here: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/kirschbombe/lyricalmap?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge))
+
 #### Powell Library (Room 220) - ask for Doug, Renee, or Simon
 _Hours:_
 
