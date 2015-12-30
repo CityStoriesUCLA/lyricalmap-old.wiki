@@ -1,6 +1,6 @@
 _In class_
 
-##Fork the lyrical map site
+####Fork the lyrical map site
 Now it's time to make your own copy of the repo/site (or "fork" it) so you can add your own content to the map! 
 * **Only one person in your group should fork the site**. The others will be added as collaborators and be able to work directly on the site that way.
 * While logged in to your GitHub account, visit the main `lyricalmap` repo: https://github.com/kirschbombe/lyricalmap
@@ -9,14 +9,14 @@ Now it's time to make your own copy of the repo/site (or "fork" it) so you can a
 * Once that's done, you should see the `lyricalmap` repository, with all the folders and files, in your own GitHub account. Check the top of the page and make sure it has "[youraccountname] / lyricalmap".
 * Do you see the folders from the "Before your come to class" assignment? (articles, images, config)
 
-##Visit your live page
+####Visit your live page
 _We want to make sure everything is working correctly, so let's visit your live project page. To do this:_
 * Click on "Settings" in the right-hand column. ![](https://guides.github.com/features/pages/settings-tab.png)
 * Scroll down to the box titled "GitHub Pages" and click on the link next to "Your site is published at".
 * It should look something like http://[githubusername].github.io/lyricalmap
 * You should see your version of _The City and the Library_ project site. **If you see "Error 404 Site not found", don't panic!** Sometimes GitHub takes a while to build a new GitHub Pages site. We can check back later. If you have a blank page, then there's a problem - let us know!
 
-##Add your teammates as collaborators
+####Add your teammates as collaborators
 Now let's add your teammates as collaborators to your forked site so they can contribute!
 * **Only the one team member that forked the site needs to add collaborators.**
 * Back in your GitHub repository (not the live project site), go to "Settings" again.
