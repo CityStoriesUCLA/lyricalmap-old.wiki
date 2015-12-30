@@ -23,6 +23,10 @@ Thursday, Feb. 18
    * [Assignment 5: Setting up your GitHub repository](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-5.-Setting-up-your-GitHub-repository)
    * [Assignment 6: Customizing your article stub](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-6:-Customizing-your-article-stub)
    * [Assignment 7: Viewing your renamed article in the project site](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-7.-Viewing-your-renamed-article-in-the-project-website)
+   * [Assignment 8: Start filling in the article stub]()
+   * [Assignment 9: Submit your work]()
+*_Homework: due Tuesday, Feb. 23_
+   * [Assignment 10: ]()
 
 Tuesday, Feb. 23
 * _In class (Lab session 2):_
