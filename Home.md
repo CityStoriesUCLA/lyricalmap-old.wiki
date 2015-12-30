@@ -25,7 +25,7 @@ Thursday, Feb. 18
    * [Assignment 7: Viewing your renamed article in the project site](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-7.-Viewing-your-renamed-article-in-the-project-website)
    * [Assignment 8: Start filling in the article stub]()
    * [Assignment 9: Submit your work]()
-*_Homework: due Tuesday, Feb. 23_
+* _Homework: due Tuesday, Feb. 23_
    * [Assignment 10: ]()
 
 Tuesday, Feb. 23
