@@ -1,5 +1,5 @@
 ####Viewing your article stub
-* To view your article stub, visit the live project site for your repository. You can find the link by clicking on "Settings" and scrolling down to ..., Or you can type the address into your browsers address bar; the link to your published site will be `[username].github.io/lyricalmap`.
+* To view your article stub, visit the live project site for your repository. You can find the link by clicking on "Settings" and scrolling down to the "GitHub Pages" section. You can also type the address into your browsers address bar; the link to your published site will be `[username].github.io/lyricalmap`.
 * Once there, click on the "hamburger" menu to expand and hover over "Articles". The first article listed should be "[Article title]". Click on it.
 * Take a look at the various sections and notice the placeholder text in "[]" -- these are text areas that you will complete as you work on your articles.
 
