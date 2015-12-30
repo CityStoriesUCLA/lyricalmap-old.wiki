@@ -4,7 +4,7 @@ Here you will find due dates and step-by-step instructions for your assignments.
 
 Thursday, Feb. 11
 * _Before class:_ 
-   * Assignment 1: Prep
+   * [Assignment 1: Preparations](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-1.-Preparations)
 
 Tuesday, Feb. 16
 * _In class:_ 
