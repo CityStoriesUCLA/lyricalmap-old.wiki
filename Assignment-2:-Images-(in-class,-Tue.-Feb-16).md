@@ -1,17 +1,20 @@
 _In class: Archives and Special Collections session. Any work not completed in class, must be completed before class on Thursday, Feb. 18._
 
-###Use the Image Worksheet to gather the relevant information for your images. 
-Ask Special Collections staff and Prof. Jaurretche for help:
-* **Archival collection name** -- this should be the full official title
-* **Image title** -- check to see if the image has a title; if not, work with Prof. Jaurretche or Cesar to give your image a title
-* **Attribution information** -- Since these images will be hosted on the web, we'll need to know (if available) the creator, date, source, etc. (the source will be UCLA Library Special Collections)
-* **Alt-text** (description of the image) -- You'll need to write a short description of your image(s) for use with screen readers. Screen readers are used by the sight-impaired to read web pages. Your description will not display on the page, but will be read aloud to users with screen readers. For guidelines on writing these descriptions, or alt-text, visit: http://webaim.org/techniques/alttext/
-* Make sure you save all this info and bring it with you to class for our hands-on session (**Monday, Nov. 16, 2015**)
+###Use the Image Worksheet to gather the relevant information for your images
+Ask Special Collections staff and Prof. Jaurretche for help.
 
-##Prepare your image(s)
-_Due date: **Thursday, Nov. 12, 2015**_
-* Make sure **images are clear** and **not photographed at an angle**
-* **Crop** and **resize** any images that need it
-* Use **.jpg** images (definitely no PDFs)
-* Rename your image(s) -- **something simple that reflects your article title**; no spaces, capitals, or other unnecessary characters; if you have multiple images, name them using the following convention: image1.jpg, image2.jpg, etc. (**But don't use "image1"** - I'm just using "image" as a placeholder. Replace "image" with a name that reflects your article. Otherwise, we'll have multiple "image1.jpg" images in the directory. It should be distinct! For example, if our article were about the Ice Follies, we might use the name "icefollies1.jpg".) You can view the naming format of the existing images here for reference: https://github.com/kirschbombe/lyricalmap/tree/gh-pages/images.
-* **Upload your images** to https://drive.google.com/folderview?id=0B4UG5eRaehFganZGNEFtX0hUUVk&usp=sharing
+First, check the "Archival Object Checklist" section to make sure you've chosen an appropriate object/image for the project.
+Be sure to have both Cesar and Prof. Jaurretche sign off on your choice(s).
+
+Next, take lots of photographs! You will only need a few images for your published article (at least 1, no more than 6), but you might want to take extra photographs to capture details that you want to remember or to ensure that you have the best shot to use in your finished article. For the best images, follow these guidelines:
+* lay your objects flat to photograph them
+* photograph from above so you don't your images are not an angle
+* make sure to avoid fingers, hands, and other things that interfere with your photo
+
+Once you've decided on an object (or objects), record all the information below for each object.
+* **Archival collection name** -- This should be the full official title. You may need to consult with Cesar for this.
+* **Image title** -- Check to see if the image has a title; if not, work with Prof. Jaurretche or Cesar to give your image a title.
+* **Attribution information** -- Since these images will be hosted on the web, we'll need to know (if available) the creator and date the object was created.
+* **Alt-text** (description of the image) -- You'll need to write a short description of your image(s) for use with screen readers. Screen readers are used by the sight-impaired to read web pages. Your description will not display on the page, but will be read aloud to users with screen readers. For guidelines on writing these descriptions, or alt-text, visit: http://webaim.org/techniques/alttext/
+* **Full citation for your object(s)** -- You'll need to include the object in your bibliography, so make sure you have the full bibliographic citation recorded before you leave the session. Ask Cesar for help if needed.
+* Any info that wasn't completed needs to be done and submitted before the next class session (**Thursday, Feb. 18**). Make sure you save all this info and bring it with you to class for our hands-on session.
