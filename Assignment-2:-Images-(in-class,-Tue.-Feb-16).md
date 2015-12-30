@@ -1,6 +1,6 @@
-_In class: Archives day_
+_In class: Archives and Special Collections session. Any work not completed in class, must be completed before class on Thursday, Feb. 18._
 
-##Gather the relevant info for your image(s) -- you can ask Special Collections staff for help
+###Use the Image Worksheet to gather the relevant information for your images. Ask Special Collections staff and Prof. Jaurretche for help:
 * **Archival collection name** -- this should be the full official title
 * **Image title** -- check to see if the image has a title; if not, work with Prof. Jaurretche or Cesar to give your image a title
 * **Attribution information** -- Since these images will be hosted on the web, we'll need to know (if available) the creator, date, source, etc. (the source will be UCLA Library Special Collections)
