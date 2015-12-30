@@ -7,4 +7,4 @@
 ####Some things to think about before coming to class
 * Your group will need to decide on a location to which you will map your article. Begin to think about places in or around Los Angeles that are important or relevant to your archival object.
 * You will also need to assign a category to your article. The categories you can choose from are: arts and culture, architecture and urban planning, politics and society, history, neighborhoods, and environment and science. Think about which category is most appropriate for your article.
-* Come to class with a title for your article. Don't worry, you can always change it later if decide to, but you will need some basic information about your article for the hands-on work we'll do in class.
+* Come to class with a title for your article. Don't worry, you can always change it later if you decide to, but you will need some basic information about your article for the hands-on work we'll do in class.
