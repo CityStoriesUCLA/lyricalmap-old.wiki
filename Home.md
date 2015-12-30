@@ -11,7 +11,7 @@ Thursday, Feb. 11
    * Introduction to the project, review of Image Worksheet and Assignment Guide. 
 
 Tuesday, Feb. 16
-* _In class:_ 
+* _In class (visit with Archives & Special Collections):_ 
    * [Assignment 2: Images](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
 * _Homework: due Thursday, Feb. 18_ 
    * Make sure you've completed and submitted [Assignment 2](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
@@ -19,12 +19,9 @@ Tuesday, Feb. 16
    * [Assignment 4: Prepare for Lab session 1](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-4:-Prepare-for-class)
 
 Thursday, Feb. 18
-
-* _In class:_
+* _In class (Lab session 1):_
    * Assignment 
 
-Tuesday, Feb.
-* _Before class:_
-   * Assignment 
-* _In class:_
+Tuesday, Feb. 23
+* _In class (Lab session 2):_
    * Assignment
