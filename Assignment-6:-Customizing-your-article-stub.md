@@ -14,3 +14,8 @@
 ![](images/edittitle.png)
 
 * Scroll down to bottom of the page, make sure "**Commit directly to the `gh-pages` branch**" option is selected, then click on the "**Commit changes**" button.
+
+####Edit the file name in the site.json file
+* Now that you've renamed your article `.xml` file, we have to change the name in one more place - in the `site.json` file.
+* Go back to the top level of your repository and click on the `config` directory.
+* 
