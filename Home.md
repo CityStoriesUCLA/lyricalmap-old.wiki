@@ -3,8 +3,8 @@
 Here you will find due dates and step-by-step instructions for your assignments.
 
 Thursday, Feb. 11
-Before class: 
-   Assignment 1: Prep
+* Before class: 
+   * Assignment 1: Prep
 
 Tuesday, Feb. 16
 In class: Assignment 2: Images
