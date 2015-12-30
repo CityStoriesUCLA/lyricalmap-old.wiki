@@ -8,7 +8,7 @@ Be sure to have both Cesar and Prof. Jaurretche sign off on your choice(s).
 
 Next, take lots of photographs! You will only need a few images for your published article (at least 1, no more than 6), but you might want to take extra photographs to capture details that you want to remember or to ensure that you have the best shot to use in your finished article. For the best images, follow these guidelines:
 * lay your objects flat to photograph them
-* photograph from above so you don't your images are not an angle
+* photograph from above so your images are not at an angle
 * make sure to avoid fingers, hands, and other things that interfere with your photo
 
 Once you've decided on an object (or objects), record all the information below for each object.
