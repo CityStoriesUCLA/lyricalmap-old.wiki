@@ -1,6 +1,6 @@
 **In class: Tuesday, Feb. 16. Archives and Special Collections session. Any work not completed in class, must be completed before class on Thursday, Feb. 18.**
 
-###Use the Image Worksheet to gather the relevant information for your images
+####Use the Image Worksheet to gather the relevant information for your images
 Ask Special Collections staff and Prof. Jaurretche for help.
 
 First, check the "Archival Object Checklist" section to make sure you've chosen an appropriate object/image for the project.
