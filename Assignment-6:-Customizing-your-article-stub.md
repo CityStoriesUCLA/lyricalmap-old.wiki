@@ -9,6 +9,8 @@
 * Here you can see the .xml file. We'll look at this in more detail shortly. For now, we want to rename the file.
 * In the top right corner of the file, look for the pencil icon. Click this to edit the file.
 ![](https://help.github.com/assets/images/help/repository/edit-file-edit-button.png)
-* In the "**Name your file**" text box at the top, give your file a name. Your file name should reflect the title of your article, but keep it short and simple with no spaces, capitals, or other unnecessary characters, for example: `lyricalmap.xml` -- don't forget the **.xml** extension!
+
+* In the file name text box at the top (where it says "my article.xml"), rename the file to reflect the title of your article. Keep it short and simple with no spaces, capitals, or other unnecessary characters, for example: `lyricalmap.xml` -- don't forget the **.xml** extension!
 ![](images/edittitle.png)
+
 * Scroll down to bottom of the page, make sure "**Commit directly to the `gh-pages` branch**" option is selected, then click on the "**Commit changes**" button.
