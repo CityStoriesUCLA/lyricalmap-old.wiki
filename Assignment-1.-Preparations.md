@@ -13,4 +13,4 @@
 ####Create your own GitHub account
 * Go to https://github.com and create your own GitHub account. This isn't necessary if you already have your own GitHub account.
 * Once you have your GitHub account, submit your GitHub username ... 
-* Gitter - send name/GitHub username and confirm that you reviewed the worksheet. Feel free to ask a question about the worksheet. URL: https://webhooks.gitter.im/e/702916bfdece6e385622
+* Gitter - send name/GitHub username and confirm that you reviewed the worksheet. Feel free to ask a question about the worksheet. 
