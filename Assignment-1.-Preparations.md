@@ -13,4 +13,4 @@
 ####Create your own GitHub account
 * Go to https://github.com and create your own GitHub account. This isn't necessary if you already have your own GitHub account.
 * Once you have your GitHub account, submit your GitHub username ... 
-* Gitter - send name/GitHub username and confirm that you reviewed the worksheet. Feel free to ask a question about the worksheet.
+* Gitter - send name/GitHub username and confirm that you reviewed the worksheet. Feel free to ask a question about the worksheet. https://gitter.im/CityStoriesUCLA/lyricalmap/lyricalmapW16?utm_source=share-link&utm_medium=link&utm_campaign=share-link
