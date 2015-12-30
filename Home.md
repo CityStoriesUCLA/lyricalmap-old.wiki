@@ -8,7 +8,7 @@ Thursday, Feb. 11
 
 Tuesday, Feb. 16
 * _In class:_ 
-   * Assignment 2: Images
+   * [Assignment 2: Images](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
 
 Thursday, Feb. 18
 * _Before class:_ 
