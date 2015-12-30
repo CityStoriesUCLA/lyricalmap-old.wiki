@@ -20,7 +20,7 @@ Tuesday, Feb. 16
 
 Thursday, Feb. 18
 * _In class (Lab session 1):_
-   * Assignment 
+   * [Assignment 5: Setting up your GitHub repository](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-5.-Setting-up-your-GitHub-repository)
 
 Tuesday, Feb. 23
 * _In class (Lab session 2):_
