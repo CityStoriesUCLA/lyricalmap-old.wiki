@@ -1,10 +1,10 @@
-##Explore the GitHub repo
+####Explore the GitHub repo
 * https://github.com/kirschbombe/lyricalmap
 * Find the `images` directory. This is where you will find the images of your archival materials. What do you notice about the arrangement and naming of these files? Now, let's go back to the main repo page (up one level)...
 * Find the `articles` directory. This is where you will put your .xml document (your encoded essay). Go ahead and click on the `lyricalmap.xml` article. This is how our encoded documents will look - don't worry, we have a template for you! but we'll get to that later...
 * Now find the `config` directory. This is where the `site.json` file lives. Go ahead and open it. Scroll down to line 70. See the list of the article filenames? This is where you will add the file name of your article so the stylesheet will load it into the framework. We'll cover this in more detail later.
 
-##Prepare the information for your map marker
+####Prepare the information for your map marker
 _To connect your article to a place on the map, you'll need to gather a few bits of information to bring with you to class._ 
 
 #####The name of your place
