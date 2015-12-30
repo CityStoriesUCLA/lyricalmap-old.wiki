@@ -1,4 +1,4 @@
-**Due: before class Thursday, Feb. 11**
+**Homework: Due before class Thursday, Feb. 11**
 
 ####Explore _Los Angeles: The City and the Library_ project site
 * https://citystoriesucla.github.io/lyricalmap
