@@ -15,4 +15,6 @@
 * Once you have your GitHub account, connect with your instructors via Gitter: [![Gitter](https://badges.gitter.im/CityStoriesUCLA/lyricalmap.svg)](https://gitter.im/CityStoriesUCLA/lyricalmap?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge). Gitter is a chat application for GitHub and will be the primary mode of communication for the project. Before class, send a chat to:
    * Submit your name and GitHub username
    * Confirm that you reviewed the worksheet
-   * Feel free to ask a question about the Image Worksheet or any other aspect of the project
+   * Tell us something you like or ask a question about the _Los Angeles: The City and the Library_ project
+
+You can also use Gitter to ask questions you might have about the Image Worksheet before class.
