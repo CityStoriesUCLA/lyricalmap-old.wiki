@@ -10,5 +10,5 @@
 * In the top right corner of the file, look for the pencil icon. Click this to edit the file.
 ![](https://help.github.com/assets/images/help/repository/edit-file-edit-button.png)
 * In the "**Name your file**" text box at the top, give your file a name. Your file name should reflect the title of your article, but keep it short and simple with no spaces, capitals, or other unnecessary characters, for example: `lyricalmap.xml` -- don't forget the **.xml** extension!
-
+![](images/edititle.png)
 * Scroll down to bottom of the page, make sure "**Commit directly to the `gh-pages` branch**" option is selected, then click on the "**Commit changes**" button.
