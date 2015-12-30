@@ -1,7 +1,6 @@
 _In class: Archives day_
 
 ##Gather the relevant info for your image(s) -- you can ask Special Collections staff for help
-_Due date: **Monday, Nov. 16, 2015, before class**_
 * **Archival collection name** -- this should be the full official title
 * **Image title** -- check to see if the image has a title; if not, work with Prof. Jaurretche or Cesar to give your image a title
 * **Attribution information** -- Since these images will be hosted on the web, we'll need to know (if available) the creator, date, source, etc. (the source will be UCLA Library Special Collections)
