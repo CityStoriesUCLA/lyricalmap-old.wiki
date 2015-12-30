@@ -1,11 +1,21 @@
-### Welcome to the "Los Angeles: the City and the Library" wiki!
+### Assignment Guide
 
-Here you will find step-by-step instructions for your assignment.
+Here you will find due dates and step-by-step instructions for your assignments.
 
-**Due dates:**
+Thursday, Feb. 11
+Before class: 
+   Assignment 1: Prep
 
-_Thursday, Nov. 12_
-* Upload images to Google Drive ([more...](https://github.com/kirschbombe/lyricalmap/wiki/0.-Images#prepare-your-images))
+Tuesday, Feb. 16
+In class: Assignment 2: Images
+
+Thursday, Feb. 18
+Before class: Assignment 3: 
+In class:
+
+Tuesday, Feb.
+Before class:
+In class:
 
 _Monday, Nov. 16 (before coming to class!)_
 * Gather relevant info for your images ([more...](https://github.com/kirschbombe/lyricalmap/wiki/0.-Images#gather-the-relevant-info-for-your-images----you-can-ask-special-collections-staff-for-help))
