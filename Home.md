@@ -13,7 +13,7 @@ Thursday, Feb. 11
 Tuesday, Feb. 16
 * _In class:_ 
    * [Assignment 2: Images](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
-* Homework: due Thursday, Feb. 18_ 
+* _Homework: due Thursday, Feb. 18_ 
    * Make sure you've completed and submitted [Assignment 2](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
    * [Assignment 3: Prep and submit your images](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-3:-Prep-and-submit-your-images)
    * [Assignment 4: Prepare for Lab session 1](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-4:-Prepare-for-class)
