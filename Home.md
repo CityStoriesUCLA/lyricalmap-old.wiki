@@ -12,6 +12,7 @@ Tuesday, Feb. 16
 
 Thursday, Feb. 18
 * _Before class:_ 
+   * Make sure you've completed and submitted [Assignment 2](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-2:-Images)
    * Assignment 3: 
 * _In class:_
    * Assignment 
