@@ -1,4 +1,5 @@
 **In class: Tuesday, Feb. 16. Archives and Special Collections session.** 
+
 Any work not completed in class, must be completed and approved before class on Thursday, Feb. 18.
 
 ####Use the [Image Worksheet](https://github.com/CityStoriesUCLA/lyricalmap/blob/gh-pages/LACityLibraryImageWorksheet.pdf) to gather the relevant information for your images
