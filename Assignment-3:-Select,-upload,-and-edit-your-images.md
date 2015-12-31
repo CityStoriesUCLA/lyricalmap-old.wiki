@@ -1,10 +1,27 @@
 **Homework: Due before class Thursday, Feb. 18**
 
-####Prepare your image(s)
-* **Crop** and **resize** any images that need it
-* Use **.jpg** images (definitely no PDFs, Word docs, etc.)
-* Name or rename your image file(s) -- **something simple that reflects your article title**; no spaces, capitals, or other unnecessary characters; if you have multiple images, name them using the following convention: trumbo1.jpg,
+####Select your images
+* You probably took more images than you need for your published article, so choose the most appropriate images.
+* You must have at least one and up to 6 images for your article.
+* You'll be able to crop and edit your images in the next steps.
+
+####Rename your image(s)
+* Use **.jpg** images (definitely no PDFs, Word docs, etc.). If you have another file type (.png), these are easy to convert using the Export or Save as function in Preview (Mac) or Paint (Windows), respectively.
+* Rename your image file(s) -- **something simple that reflects your article title**; no spaces, capitals, or other unnecessary characters; if you have multiple images, name them using the following convention: trumbo1.jpg,
 trumbo2.jpg… You can view the naming format of the existing images here for reference: https://github.com/CityStoriesUCLA/lyricalmap/tree/gh-pages/images.
 
-####Submit your images
-* **Upload your images** to https://drive.google.com/folderview?id=0B4UG5eRaehFganZGNEFtX0hUUVk&usp=sharing
+####Upload your images
+* The project images are hosted from a Shared Album in Google Photos. 
+* **Upload your images** here: https://goo.gl/photos/qip7AAY3Qq3ZSfAU8. 
+
+####Edit your images
+* If your images need it, you can **Crop** and **resize** in Google Photo
+* To edit, select your image, then click on the pencil icon in the top right corner to edit
+* The first option allows you to adjust light, color, etc. or use the "Auto" function to adjust automagically.
+* Skip the second option (Filters) - we won't be using these.
+* The third option allows you to crop and straighten your images.
+![](images/gphotosedit.png)
+
+####Submit your work
+* Once you've completed the image work above, send a chat message via Gitter saying that your team has uploaded their images. 
+* Please include the image file name of your first image (i.e. trumbo1.jpg)
