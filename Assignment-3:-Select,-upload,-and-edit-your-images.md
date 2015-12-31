@@ -13,6 +13,7 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 ####Upload your images
 * The project images are hosted from a Shared Album in Google Photos. 
 * **Upload your images** here: https://goo.gl/photos/qip7AAY3Qq3ZSfAU8. 
+![](images/gphotoupload.png)
 
 ####Edit your images
 * If your images need it, you can **Crop** and **resize** in Google Photo
@@ -24,4 +25,4 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via Gitter saying that your team has uploaded their images. 
-* Please include the image file name of your first image (i.e. trumbo1.jpg)
+* Please include the image file name of your first image (i.e. trumbo1.jpg) [![Gitter](https://badges.gitter.im/CityStoriesUCLA/lyricalmap.svg)](https://gitter.im/CityStoriesUCLA/lyricalmap?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
