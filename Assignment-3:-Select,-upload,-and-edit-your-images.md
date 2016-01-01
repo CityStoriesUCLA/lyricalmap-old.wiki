@@ -12,8 +12,7 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 
 ####Upload your images
 * The project images are hosted from a Shared Album in Google Photos. 
-* **Upload your images** here: https://goo.gl/photos/qip7AAY3Qq3ZSfAU8. 
-![](images/gphotoupload.png)
+* **Upload your images** here: https://drive.google.com/folderview?id=0B4UG5eRaehFgdjdNcDFwYTdhVEU&usp=sharing
 
 ####Edit your images
 * If your images need it, you can **Crop** and **resize** in Google Photo
