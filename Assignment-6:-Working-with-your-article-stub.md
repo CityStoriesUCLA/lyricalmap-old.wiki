@@ -15,7 +15,11 @@
 
 * While we're in edit mode, let's give the article a title. Look at the file around line 9. See where is says [Article title] in between the `<title>` tags? Let's replace this text _and the brackets_ with the title of your article. You can always change this later if you decide, so don't worry if it's not perfect.
 
-![](images/articletitle1.png)  ![](images/articletitle2.png)  ![](images/articletitle3.png)
+![](images/articletitle1.png)
+
+![](images/articletitle2.png)
+
+![](images/articletitle3.png)
 
 * Scroll down to bottom of the page, make sure "**Commit directly to the `gh-pages` branch**" option is selected, then click on the "**Commit changes**" button.
 
