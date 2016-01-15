@@ -13,6 +13,11 @@
 ####Create your own GitHub account
 * Go to https://github.com and create your own GitHub account. This isn't necessary if you already have your own GitHub account.
 
+####Set up your UCLA Box account
+* Box is a cloud-based file storage service (like Dropbox) which we will use to host the images for our class project. 
+* UCLA provides free Box accounts to all students, faculty, and staff.
+* To set up your Box account, review the instructions here: https://www.it.ucla.edu/box/individual-box-accounts
+
 ####Sign up for Slack
 * Once you have completed everything above, connect with your instructors via Slack
 * Slack is a messaging application and will be the primary mode of communication for the project
@@ -20,6 +25,7 @@
 * Before class, send a message via Slack with the following information:
    * Your GitHub username
    * Confirmation that you reviewed the worksheet
+   * Confirmation that you can access your UCLA Box account
    * Something you like about or questions regarding the _Los Angeles: The City and the Library_ project
 
 You can also use Slack to ask questions you might have about the Image Worksheet or any other assignments through the quarter.
