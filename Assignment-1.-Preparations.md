@@ -12,9 +12,14 @@
 
 ####Create your own GitHub account
 * Go to https://github.com and create your own GitHub account. This isn't necessary if you already have your own GitHub account.
-* Once you have your GitHub account, connect with your instructors via Gitter: [![Gitter](https://badges.gitter.im/CityStoriesUCLA/lyricalmap.svg)](https://gitter.im/CityStoriesUCLA/lyricalmap?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge). Gitter is a chat application for GitHub and will be the primary mode of communication for the project. Before class, send a chat to:
-   * Submit your name and GitHub username
-   * Confirm that you reviewed the worksheet
-   * Tell us something you like or ask a question about the _Los Angeles: The City and the Library_ project
 
-You can also use Gitter to ask questions you might have about the Image Worksheet before class.
+####Sign up for Slack
+* Once you have completed everything above, connect with your instructors via Slack
+* Slack is a messaging application and will be the primary mode of communication for the project
+* Sign up for Slack using your **UCLA email** address here: https://citystoriesucla.slack.com/signup
+* Before class, send a message via Slack with the following information:
+   * Your GitHub username
+   * Confirmation that you reviewed the worksheet
+   * Something you like about or questions regarding the _Los Angeles: The City and the Library_ project
+
+You can also use Slack to ask questions you might have about the Image Worksheet or any other assignments through the quarter.
