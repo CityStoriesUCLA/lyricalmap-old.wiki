@@ -1,6 +1,6 @@
-**In class: Tuesday, Feb. 16. Archives and Special Collections session.** 
+**In class: Thursday, Feb. 11. Archives and Special Collections session.** 
 
-Any work not completed in class, must be completed and approved before class on Thursday, Feb. 18.
+Any work not completed in class, must be completed and approved before class on Tuesday, Feb. 16.
 
 ####Use the [Image Worksheet](https://github.com/CityStoriesUCLA/lyricalmap/blob/gh-pages/LACityLibraryImageWorksheet.pdf) to gather the relevant information for your images
 Ask Special Collections staff and Prof. Jaurretche for help.
@@ -21,4 +21,4 @@ Once you've decided on an object (or objects), record all the information below 
 * **Full citation for your object(s)** -- You'll need to include the object in your bibliography, so make sure you have the full bibliographic citation recorded before you leave the session. Ask Cesar for help if needed.
 * **Image file naming scheme** -- Think about the naming scheme for your image files. We want these to be consistent and reflect the subject of your article. For example, if your are writing about Dalton Trumbo, your image file names might be: trumbo1.jpg, trumbo2.jpg, etc. Do not use any spaces, underscores, hyphens, or other extra characters - keep it simple!
 
-Any info that wasn't completed needs to be done and submitted before the next class session (**Thursday, Feb. 18**). Make sure you save all this info and bring it with you to class for our hands-on session.
+Any info that wasn't completed needs to be done and submitted before the next class session (**Tuesday, Feb. 16**). Make sure you save all this info and bring it with you to class for our hands-on session.
