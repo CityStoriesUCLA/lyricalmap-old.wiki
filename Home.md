@@ -19,7 +19,7 @@ Tuesday, Feb. 16
 * _In class:_ 
    * 
 * _Homework: due Tuesday, Feb. 18_ 
-   * [Assignment 4: Prepare for Lab session 1](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-4:-Prepare-for-class)
+   * [Assignment 4: Prepare for Lab session 1](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-4:-Prepare-for-Lab-session-1)
 
 Thursday, Feb. 18
 * _In class (Lab session 1):_
