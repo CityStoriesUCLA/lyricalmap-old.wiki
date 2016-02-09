@@ -17,7 +17,8 @@ Thursday, Feb. 11
 
 Tuesday, Feb. 16
 * _In class:_ 
-   * 
+   * Research paper drafts
+   * Lawrence Clark Powell essay
 * _Homework: due Tuesday, Feb. 18_ 
    * [Assignment 4: Prepare for Lab session 1](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-4:-Prepare-for-Lab-session-1)
 
