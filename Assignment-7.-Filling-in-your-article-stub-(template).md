@@ -19,15 +19,6 @@ The first section is the `<teiHeader>` where we will put our metadata. (What's m
 
 _Now, let's save our changes and check out the live page again to see the info we just added._ Remember, you may need to clear your browser's cache or try opening in a new browser to see your changes.
 
-####Map marker (`note type="mapmaker"`)
-* For this section, you will use the map marker information that you gathered before class.
-* First, let's add the place name to the template, in between the opening and closing `<placeName>` tags.
-* In this same element (tag), we'll add the "category" that best describes your topic. You'll want to place this category between the quotes in the `<placeName type="">` tag.
-* On the next line, enter your geo-coordinates -- remember: longitude, then latitude!
-* Finally, in between the opening and closing `<p>` tags, add your brief summary or description.
-
-_Let's check the live page again to make sure our map marker displays on the map._
-
 ####Bibliography (`div type="bibliography"`)
 * Once you have items for your bibliography, place the text of each entry in between an opening and closing `<bibl>` tag in the `<div type="bibliography>"` section.
 
@@ -70,3 +61,12 @@ Once you have the final draft of your annotation ready, you can add this to your
 * First, create an opening `<p>` and closing `</p> tag within the `<div type="article">` element.
 * Copy only one paragraph of text from your plain text file and paste it inbetween the opening and closing tags. 
 * Repeat as necessary!
+
+####Map marker (`note type="mapmaker"`)
+* For this section, you will use the map marker information that you gathered before class.
+* First, let's add the place name to the template, in between the opening and closing `<placeName>` tags.
+* In this same element (tag), we'll add the "category" that best describes your topic. You'll want to place this category between the quotes in the `<placeName type="">` tag.
+* On the next line, enter your geo-coordinates -- remember: longitude, then latitude!
+* Finally, in between the opening and closing `<p>` tags, add your brief summary or description.
+
+_Let's check the live page again to make sure our map marker displays on the map._
