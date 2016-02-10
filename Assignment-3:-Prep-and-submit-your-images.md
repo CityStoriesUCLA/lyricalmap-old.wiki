@@ -24,5 +24,5 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 ![](images/gphotosedit.png)
 
 ####Submit your work
-* Once you've completed the image work above, send a chat message via Gitter saying that your team has uploaded their images. 
-* Please include the image file name of your first image (i.e. trumbo1.jpg) [![Gitter](https://badges.gitter.im/CityStoriesUCLA/lyricalmap.svg)](https://gitter.im/CityStoriesUCLA/lyricalmap?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+* Once you've completed the image work above, send a chat message via Slack
+* Please include the image file name of your first image (i.e. trumbo1.jpg)
