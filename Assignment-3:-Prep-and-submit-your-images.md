@@ -12,7 +12,7 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 
 ####Upload your images
 * The project images are hosted using a shared Box UCLA account. 
-* **Upload your images** here: [Box Image Uploader](app.box.com/embed/upload.js?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20Lyrical%20Map&r=1)
+* **Upload your images** here: [Box Image Uploader](https://ucla.app.box.com/upload_widget_preview?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1)
 
 
 ####Edit your images
