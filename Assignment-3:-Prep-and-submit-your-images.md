@@ -11,8 +11,8 @@
 trumbo2.jpg… You can view the naming format of the existing images here for reference: https://github.com/CityStoriesUCLA/lyricalmap/tree/gh-pages/images.
 
 ####Upload your images
-* The project images are hosted from a Shared Album in Google Photos. 
-* **Upload your images** here: https://drive.google.com/folderview?id=0B4UG5eRaehFgdjdNcDFwYTdhVEU&usp=sharing
+* The project images are hosted using a shared Box UCLA account. 
+* **Upload your images** here: <script src="https://app.box.com/embed/upload.js?token=7nwyrmr5g6euwsxphmu3sags56nqq8lv&folder_id=6229088701&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1" type="text/javascript"></script>
 
 ####Edit your images
 * If your images need it, you can **Crop** and **resize** in Google Photo
