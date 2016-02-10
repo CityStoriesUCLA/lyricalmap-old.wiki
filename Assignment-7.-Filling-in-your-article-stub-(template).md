@@ -20,6 +20,8 @@ The first section is the `<teiHeader>` where we will put our metadata. (What's m
 _Now, let's save our changes and check out the live page again to see the info we just added._ Remember, you may need to clear your browser's cache or try opening in a new browser to see your changes.
 
 ####Bibliography (`div type="bibliography"`)
+* Next, we'll add the citation(s) for the archival objects we will be writing about. You should already have this information in your Image Worksheet from your archives and special collections visit.
+* 
 * Once you have items for your bibliography, place the text of each entry in between an opening and closing `<bibl>` tag in the `<div type="bibliography>"` section.
 
 ####Images (`div type="images"`)
