@@ -10,18 +10,12 @@
 * Rename your image file(s) -- **something simple that reflects your article title**; no spaces, capitals, or other unnecessary characters; if you have multiple images, name them using the following convention: trumbo1.jpg,
 trumbo2.jpg… You can view the naming format of the existing images here for reference: https://github.com/CityStoriesUCLA/lyricalmap/tree/gh-pages/images.
 
+####Edit your images
+
+
 ####Upload your images
 * The project images are hosted using a shared Box UCLA account. 
 * **Upload your images** here: [Box Image Uploader](https://ucla.app.box.com/upload_widget_preview?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1)
-
-
-####Edit your images
-* If your images need it, you can **Crop** and **resize** in Google Photo
-* To edit, select your image, then click on the pencil icon in the top right corner to edit
-* The first option allows you to adjust light, color, etc. or use the "Auto" function to adjust automagically.
-* Skip the second option (Filters) - we won't be using these.
-* The third option allows you to crop and straighten your images.
-![](images/gphotosedit.png)
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via Slack
