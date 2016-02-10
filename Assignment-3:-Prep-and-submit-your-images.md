@@ -11,7 +11,8 @@
 trumbo2.jpg… You can view the naming format of the existing images here for reference: https://github.com/CityStoriesUCLA/lyricalmap/tree/gh-pages/images.
 
 ####Edit your images
-
+* If your images need it, **Crop** and **resize** each image to get it ready for publishing on the web
+* There are a number of software options for this including Preview (Mac), Paint (Windows), Gimp (free alternative to Photoshop), and of course Adobe Photoshop.
 
 ####Upload your images
 * The project images are hosted using a shared Box UCLA account. 
