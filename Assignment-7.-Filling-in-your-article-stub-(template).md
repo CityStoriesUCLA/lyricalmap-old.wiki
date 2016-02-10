@@ -17,7 +17,7 @@ The first section is the `<teiHeader>` where we will put our metadata. (What's m
 * `<publicationStmt>`: the publication statement contains the `<publisher>` and `<date>` tags. The publisher and date should already be filled in for you and should be "Winter 2016" with a _machine readable date_ of 2016 -- `<date when="2016">`. 
 * `<relatedItem>`: the related item field is where you will put the name of the archival collection from which your materials are sourced. Make certain you put the full collection title with dates, if any. You should have collected this information during your visit with archives and special collections.
 
-_Now, let's check out the live page again to see the info we just added._
+_Now, let's save our changes and check out the live page again to see the info we just added._ Remember, you may need to clear your browser's cache or try opening in a new browser to see your changes.
 
 ####Article (`div type="article"`)
 * The `div type="article"` section is where the text of your annotation will go. You probably haven't written this yet, so this is something you will add later on your own. See the section on [Completing the article body](https://github.com/kirschbombe/lyricalmap/wiki/5.-Completing-the-article-template#the-article-body).
