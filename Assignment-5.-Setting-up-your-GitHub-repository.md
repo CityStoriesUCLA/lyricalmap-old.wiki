@@ -22,7 +22,7 @@ Now let's add your teammates as collaborators to your forked site so they can co
 * Back in your GitHub repository (not the live project site), go to "Settings" again.
 * In the left navigation, there is a menu item for "Collaborators" - click it. ![](https://help.github.com/assets/images/help/repository/repo-settings-collaborators.png)
 * In the text box, enter the GitHub usernames of your team mates, one by one, clicking on the "Add collaborator" button after each one.
-* Go ahead and add Dawn as a collaborator, too. GitHub username: kirschbombe.
+* Go ahead and add Dawn and Andy as a collaborators, too. GitHub usernames: 'kirschbombe' and 'andyrutkowskiucla'. This will come in handy if Dawn or Andy need to help you troubleshoot down the road.
 * You should now see each of your teammates listed here.
 * Your collaborators will receive an email letting them know they can contribute to your new forked repository.
 * Collaborators should login to their GitHub accounts and see "lyricalmap" in their list of repositories.
