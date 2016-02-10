@@ -21,8 +21,10 @@ _Now, let's save our changes and check out the live page again to see the info w
 
 ####Bibliography (`div type="bibliography"`)
 * Next, we'll add the citation(s) for the archival objects we will be writing about. You should already have this information in your Image Worksheet from your archives and special collections visit.
-* 
-* Once you have items for your bibliography, place the text of each entry in between an opening and closing `<bibl>` tag in the `<div type="bibliography>"` section.
+* Using MLA format, add your first citation in between the opening and closing `<bibl>` tags in the `<div type="bibliography>"` section.
+* Once you have more items for your bibliography, place the text of each entry in between additional opening and closing `<bibl>` tags. Be sure to put your citations in alphabetical order by author or, if no author, by title.
+
+_Now, let's save our changes again and check out the live page again to see the info we just added._ Remember, you may need to clear your browser's cache or try opening in a new browser to see your changes.
 
 ####Images (`div type="images"`)
 Now the images! If you uploaded your image(s) to the Google Drive folder by the deadline, you should see your image(s) in the `images` directory of your GitHub repository. If you don't see your image(s), let us know.
