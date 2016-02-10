@@ -1,6 +1,6 @@
 ##Adding new content to your article
 Whenever you want to add new content or edit your existing content, you'll need to use the **Edit** mode.
-* Navigate to your article .xml file in the `articles` directory.
+* Navigate to the .xml file for your article in the `articles` directory.
 * Click on the .xml file to open it.
 * Click on the **pencil icon** in the top right of the file.
 * Once you are in **Edit** mode, you can switch from "No wrap" to "**Soft wrap**" in the pull-down menu in the top right corner of the file area. This will wrap the text so you can see all your content in the window.
