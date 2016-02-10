@@ -19,9 +19,6 @@ The first section is the `<teiHeader>` where we will put our metadata. (What's m
 
 _Now, let's save our changes and check out the live page again to see the info we just added._ Remember, you may need to clear your browser's cache or try opening in a new browser to see your changes.
 
-####Article (`div type="article"`)
-* The `div type="article"` section is where the text of your annotation will go. You probably haven't written this yet, so this is something you will add later on your own. See the section on [Completing the article body](https://github.com/kirschbombe/lyricalmap/wiki/5.-Completing-the-article-template#the-article-body).
-
 ####Map marker (`note type="mapmaker"`)
 * For this section, you will use the map marker information that you gathered before class.
 * First, let's add the place name to the template, in between the opening and closing `<placeName>` tags.
@@ -63,7 +60,9 @@ Collaborators can commit their changes to a new branch, with each working on the
 
 _I encourage you to save the content of all sections of your .xml file, just in case you need to begin again._
 
-##The article body
+####The Article body (`div type="article"`)
+* The `div type="article"` section is where the text of your annotation will go. You probably haven't finished this yet, so this is something you will add later on your own.
+
 Once you have the final draft of your annotation ready, you can add this to your article stub. Since you will be adding larger bits of text, you want to be very careful about copying and pasting your work. This can corrupt the .xml file and break your site - if this happens, you'll need to start again with a new .xml document!
 * Save the text of your annotation as a plain text file (.txt).
 * Open your .xml file (in GutHub) in Edit mode.
