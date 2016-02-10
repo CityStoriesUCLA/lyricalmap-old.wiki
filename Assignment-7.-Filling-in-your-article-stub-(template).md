@@ -12,10 +12,10 @@ We are going to fill in some of your content here in class to get you started.
 
 ####The metadata (`<teiHeader>`)
 The first section is the `<teiHeader>` where we will put our metadata. (What's metadata?)
-* `<titleStmt>`: this is the "title statement" where you will put the title of your article (`<title>`) and the names of the authors (`<author>`). Put the text right in between the opening and closing tags, like so: 
-`<title>My Awesome Article</title>` and `<author>Dawn Childress</author>` _Notice how there are no spaces between the tags and the text?_ Each author should be entered on a new line surrounded by opening and closing `<author>` tags.
-* `<publicationStmt>`: the publication statement contains the `<publisher>` and `<date>` tags. Enter the semester and year for the date (this is Fall 2015) and make sure the _machine readable date_ is 2015 -- `<date when="2015">`. The publisher should already be filled in for you.
-* `<relatedItem>`: the related item field is where you will put the name of the archival collection from which your materials are sourced. Make certain you put the full collection title with dates, if any.
+* `<titleStmt>`: this is the "title statement" where you will put the title of your article (`<title>`) and the names of the authors (`<author>`). We've already added the article title here, so let's put the authors' names right in between the opening and closing tags, like so: 
+`<author>Dawn Childress</author>` _Notice how there are no spaces between the tags and the text?_ Each author should be entered on a new line surrounded by opening and closing `<author>` tags.
+* `<publicationStmt>`: the publication statement contains the `<publisher>` and `<date>` tags. The publisher and date should already be filled in for you and should be "Winter 2016" with a _machine readable date_ of 2016 -- `<date when="2016">`. 
+* `<relatedItem>`: the related item field is where you will put the name of the archival collection from which your materials are sourced. Make certain you put the full collection title with dates, if any. You should have collected this information during your visit with archives and special collections.
 
 _Now, let's check out the live page again to see the info we just added._
 
