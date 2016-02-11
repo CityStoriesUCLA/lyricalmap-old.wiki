@@ -18,6 +18,9 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 * The project images are hosted using a shared Box UCLA account. 
 * **Upload your images** here: [Box Image Uploader](https://ucla.app.box.com/upload_widget_preview?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1)
 
+####Viewing your images in Box / Finding the image's "Direct Link"
+* 
+
 ####Submit your work
 * Once you've completed the image work above, send a chat message via Slack
 * Please include the image file name of your first image (i.e. trumbo1.jpg)
