@@ -17,6 +17,7 @@
 * Box is a cloud-based file storage service (like Dropbox) which we will use to host the images for our class project. 
 * UCLA provides free Box accounts to all students, faculty, and staff.
 * To set up your Box account, review the instructions here: https://www.it.ucla.edu/box/individual-box-accounts
+* If you are having trouble setting up your UCLA Box account, you can use a non-UCLA Box account for this assignment.
 
 ####Sign up for Slack
 * Once you have completed everything above, connect with your instructors via Slack
