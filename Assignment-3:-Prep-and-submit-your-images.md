@@ -19,7 +19,11 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 * **Upload your images** here: [Box Image Uploader](https://ucla.app.box.com/upload_widget_preview?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1)
 
 ####Viewing your images in Box / Finding the image's "Direct Link"
-* 
+* Once your images are uploaded, you will need to make note of the image's "Direct Link" - you will need this to embed the image(s) in your article.
+* First, access the Images folder using this link: https://ucla.box.com/signup/collablink/d_6117804850/75d6b6a168c1b
+* You should see your uploaded images here along with those of your classmates. **Be careful not to edit or delete others' images!** 
+* If you need to edit or rename any of your images, come to this folder to do so.
+* To find the "Direct Link" for the image, 
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via **Slack**
