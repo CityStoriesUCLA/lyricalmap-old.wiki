@@ -1,7 +1,7 @@
 **Homework: Due before class Thursday, Feb. 18**
 
 ####Select your images
-* You probably took more images than you need for your published article, so choose the most appropriate images.
+* You probably took more images than you need for your published article, so **choose the most appropriate images**.
 * You must have at least one and up to 6 images for your article.
 * You'll be able to crop and edit your images in the next steps.
 
