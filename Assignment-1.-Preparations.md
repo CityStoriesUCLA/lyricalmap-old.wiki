@@ -22,7 +22,7 @@
 * Once you have completed everything above, connect with your instructors via Slack
 * Slack is a messaging application and will be the primary mode of communication for the project
 * Sign up for Slack using your **UCLA email** address here: https://citystoriesucla.slack.com/signup
-* Before class, send a message via Slack with the following information:
+* Before class, send a message via Slack with the following information (**please submit in the #assignment1 channel**):
    * Your GitHub username
    * Confirmation that you reviewed the worksheet
    * Confirmation that you can access your UCLA Box account
