@@ -23,4 +23,4 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via Slack
-* Please include the image file name of your first image (i.e. trumbo1.jpg)
+* Please include the image file name of your first image (i.e. trumbo1.jpg) and a "Direct Link" to one of your images
