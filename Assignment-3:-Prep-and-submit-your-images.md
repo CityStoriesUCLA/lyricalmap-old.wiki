@@ -23,8 +23,16 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 * First, access the Images folder using this link: https://ucla.box.com/signup/collablink/d_6117804850/17e8a0c7e8a991
 * You should see your uploaded images here along with those of your classmates. **Be careful not to edit or delete others' images!** 
 * If you need to edit or rename any of your images, come to this folder to do so.
-* To find the "Direct Link" for the image, open the image's menu (the three dots [...]) and select "Sharing", then "Share Link".
+* To find the "**Direct Link**" for the image, open the image's menu (the three dots [...]) and select "**Sharing**", then "**Share Link**".
 ![](images/directlink.png)
+
+* This will open a pop-up window. Make sure "**People with the link**" is selected in the pull-down menu, then click on the **gear icon** just above the link.
+![](images/sharedlink.png)
+
+* This opens _another_ pop-up window. Under "Allow download", make sure "**Allow viewers to download**" is checked.
+*  Copy the "Direct Link" from the bottom field. This will be the link you need to embed the image in your article later.
+* Make sure you do this for each of your images!
+![](images/sharedlink2.png)
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via **Slack**
