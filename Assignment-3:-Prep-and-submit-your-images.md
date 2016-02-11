@@ -20,7 +20,7 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 
 ####Viewing your images in Box / Finding the image's "Direct Link"
 * Once your images are uploaded, you will need to make note of the image's "Direct Link" - you will need this to embed the image(s) in your article.
-* First, access the Images folder using this link: https://ucla.box.com/signup/collablink/d_6117804850/75d6b6a168c1b
+* First, access the Images folder using this link: https://ucla.box.com/signup/collablink/d_6117804850/17e8a0c7e8a991
 * You should see your uploaded images here along with those of your classmates. **Be careful not to edit or delete others' images!** 
 * If you need to edit or rename any of your images, come to this folder to do so.
 * To find the "Direct Link" for the image, 
