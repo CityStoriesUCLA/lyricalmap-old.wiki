@@ -23,7 +23,8 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 * First, access the Images folder using this link: https://ucla.box.com/signup/collablink/d_6117804850/17e8a0c7e8a991
 * You should see your uploaded images here along with those of your classmates. **Be careful not to edit or delete others' images!** 
 * If you need to edit or rename any of your images, come to this folder to do so.
-* To find the "Direct Link" for the image, open the image's menu (the three dots [...]) and select "Sharing", then ""
+* To find the "Direct Link" for the image, open the image's menu (the three dots [...]) and select "Sharing", then "Share Link".
+![Direct Link]()
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via **Slack**
