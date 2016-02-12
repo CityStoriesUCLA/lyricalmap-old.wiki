@@ -17,6 +17,7 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 ####Upload your images
 * The project images are hosted using a shared **Box UCLA account**. 
 * **Upload your images** here: [Box Image Uploader](https://ucla.app.box.com/upload_widget_preview?token=b0n8mdnn7eiqbykz2kkgnsufqnu4seww&folder_id=6117804850&w=385&h=385&i=&d=1&t=Submit%20file%20to%20ANDRZEJ%20RUTKOWSKI&r=1)
+* Once your images are in Box, you will be able to rename and even edit your images from within Box using "Box Edit." You'll need to turn this on for your Box account.
 
 ####Viewing your images in Box / Finding the image's "Direct Link"
 * Once your images are uploaded, you will need to make note of the image's "Direct Link" - you will need this to embed the image(s) in your article.
