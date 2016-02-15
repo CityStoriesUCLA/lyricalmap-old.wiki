@@ -29,7 +29,7 @@ Thursday, Feb. 18
    * [Assignment 7: Start filling in your article stub (template)](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-07.-Start-filling-in-your-article-stub-(template))
    * [Assignment 8: Submit your work with a "Pull Request"](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-08.-Submit-your-work-with-a-%22Pull-Request%22)
 * _Homework: due Tuesday, Feb. 23_
-   * [Assignment 9: The Map Marker worksheet]()
+   * [Assignment 9: The Map Marker worksheet](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-09.-The-Map-Marker-worksheet)
    * [Assignment 10: ](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-10:) fill in more stuff keep writing annotations, compile bibliography
 
 Tuesday, Feb. 23
