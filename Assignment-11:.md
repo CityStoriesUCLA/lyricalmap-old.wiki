@@ -2,7 +2,7 @@
 * For this section, you will use the map marker information that you gathered in the [Map Marker worksheet](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-09.-The-Map-Marker-worksheet) before class.
 * First, let's add the place name to the template, in between the opening and closing `<placeName>` tags.
 * In this same element (tag), we'll add the "category" that best describes your topic. You'll want to place this category between the quotes in the `<placeName type="">` tag. **Make sure you add the category exactly as it appears in the worksheet list!**
-* On the next line, enter your geo-coordinates -- remember: longitude, then latitude!
+* On the next line, enter your geo-coordinates -- remember: lon lat! (and no commas, just a space in between)
 * Finally, in between the opening and closing `<p>` tags, add your brief summary or description.
 * Scroll down and commit your changes when you've finished.
 
