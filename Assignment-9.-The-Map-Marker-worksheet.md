@@ -3,6 +3,8 @@ _**Homework: Due before class Tuesday, Feb. 23, 2016**_
 ####Prepare the information for your map marker
 _To connect your article to a place on the map, you'll need to gather a few bits of information to bring with you to class._ There is also a [Map Marker worksheet](http://citystoriesucla.github.io/lyricalmap/LACityLibraryMapWorksheet.pdf) that you can fill out and bring to class. You can also find this worksheet in the `lyricalmap` repository.
 
+The information you will collect is listed here and on the worksheet:
+
 #####The name of your place
 * Work with Prof. Jaurretche to determine a location in Los Angeles for your map marker - and provide a name. 
 * Is it a street name? Neighborhood? Business? Cultural attraction?
