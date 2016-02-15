@@ -1,6 +1,6 @@
 ### Assignment Guide
 
-Here you will find due dates and step-by-step instructions for your assignments.
+Here you will find due dates and step-by-step instructions for your assignments. **Do not wait until the last minute.** You will likely experience issues (both technical and editorial) and will need time to edit, troubleshoot, and/or receive help.
 
 Tuesday, Feb. 9
 * _In class:_
