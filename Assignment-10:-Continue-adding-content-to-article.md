@@ -1,6 +1,6 @@
 _**Homework: Due before class on Tuesday, Feb. 23, 2016**_
 
-####Continue to add content to your article
+####Complete the teiHeader, bibliography, and image sections
 * Make certain your metadata (`<teiHeader>`) is complete: title, authors, collection name
 * Add the rest of the items (citations) to complete your bibliography. What other resources did you consult? You should have at least two in addition to your archival items.
 * Finish adding the titles, descriptions, alt-text, and other information for your images. Insert the URLs to your images if you have them ready.
