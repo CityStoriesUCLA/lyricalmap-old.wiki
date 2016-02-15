@@ -1,3 +1,5 @@
+**_In class: Tuesday, Feb. 23, 2016_**
+
 ####Map marker (`note type="mapmarker"`)
 * For this section, you will use the map marker information that you gathered in the [Map Marker worksheet](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-09.-The-Map-Marker-worksheet) before class.
 * First, let's add the place name to the template, in between the opening and closing `<placeName>` tags.
