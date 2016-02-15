@@ -1,4 +1,4 @@
-_Due **before class** on Thursday, Feb. 18, 2016_
+_Homework: Due **before class** on Thursday, Feb. 18, 2016_
 
 ####Explore the GitHub repository
 * https://github.com/CityStoriesUCLA/lyricalmap
