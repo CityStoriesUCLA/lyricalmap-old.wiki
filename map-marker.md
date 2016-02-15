@@ -18,6 +18,6 @@ _To connect your article to a place on the map, you'll need to gather a few bits
 * We'll need geographic coordinates to pin the marker to the map. You can look up geographic coordinates for your location here: http://www.gps-coordinates.net
 * Most geo-coordinates you see display the coordinates as "Latitude Longitude"; We're using an encoding standard called GeoJSON for our geographic information. GeoJSON uses these in reverse, so "**Longitude Latitude**". Make sure when you record your coordinates, that you list the longitude first, then the latitude.
 
-#####Text for your place marker
+#####Brief description for your place marker
 * Each article has a corresponding place marker, or pop-up, on the map. This displays the place name and a brief description.
 * Write a short summary, quote, or description that reflects the importance of the place to the item(s) about which you are writing. You can change this later as your annotation develops, but go ahead and put in a short summary now.
