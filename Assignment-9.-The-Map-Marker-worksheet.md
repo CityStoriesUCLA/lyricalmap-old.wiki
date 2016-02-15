@@ -1,5 +1,7 @@
+_**Homework: Due before class Tuesday, Feb. 23, 2016**_
+
 ####Prepare the information for your map marker
-_To connect your article to a place on the map, you'll need to gather a few bits of information to bring with you to class._ 
+_To connect your article to a place on the map, you'll need to gather a few bits of information to bring with you to class._ There is also a [Map Marker worksheet]() that you can fill out and bring to class.
 
 #####The name of your place
 * Work with Prof. Jaurretche to determine a location in Los Angeles for your map marker - and provide a name. 
