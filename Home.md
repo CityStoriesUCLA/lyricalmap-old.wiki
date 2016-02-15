@@ -36,3 +36,5 @@ Tuesday, Feb. 23
 * _In class (Lab session 2):_
    * Review images, pull requests, etc.
    * [Assignment 11: Map Marker and Article Body](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-11:-Map-Marker-and-Article-Body)
+* _Homework: due ?????_
+   * Complete your article .xml file, check over your work and your live site to make sure everything is displaying correctly, then submit your final "[Pull Request](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-08.-Submit-your-work-with-a-%22Pull-Request%22)"! **Do not wait until the last minute!** You will likely experience issues (both technical and editorial) and will need time to troubleshoot and/or receive help.
