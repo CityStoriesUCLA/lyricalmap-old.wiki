@@ -12,10 +12,10 @@ _Let's check the live page again to make sure our map marker displays on the map
 The `div type="article"` section is where the text of your annotation will go. You probably haven't finished this yet, so this is something you will add later on your own. For now, you can fill in some placeholder text.
 
 Since you will be adding larger bits of text, you want to be very careful about copying and pasting your work. This can corrupt the .xml file and break your site - if this happens, you may need to start again! See 
-* Save the text of your annotation as a plain text file (.txt).
+* Save the text of your annotation as a **plain text file** (.txt). **Do not copy and paste from a Word document or other pre-formatted file!**
 * Open your .xml file (in GutHub) in Edit mode.
 * Each paragraph of your text should be enclosed in it's own set of `<p></p>` tags in the .xml file.
-* First, create an opening `<p>` and closing `</p> tag within the `<div type="article">` element.
+* First, create an opening `<p>` and closing `</p> tag within the `<div type="article">` element. You should already have a few example paragraphs to get you started.
 * Copy only one paragraph of text from your plain text file and paste it inbetween the opening and closing tags. 
 * Repeat as necessary!
-* Beware: special characters, like the `&`, need a special code to work in an XML document. See ["Special Formatting and Characters"](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Tips:-Special-formatting-&-characters).
+* **Beware**: special characters, like the `&`, need a special code to work in an XML document. See ["Special Formatting and Characters"](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Tips:-Special-formatting-&-characters).
