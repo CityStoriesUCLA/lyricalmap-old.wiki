@@ -7,5 +7,5 @@ To submit your article, you are going to do a **Pull request**. A pull request w
 * If you want to, you can scroll down and see the changes you've made since forking the main project repository.
 * When you are ready, click on the big green "Create pull request" button.
 
-That's it! Once we receive your pull request, we'll look over your page. If everything looks good, we'll merge it into the main project page. If there are any issues, we'll let you know so you can fix them.
+That's it! Once we receive your pull request, we'll look over your page. If everything looks good, we'll merge it into the main project page. If there are any issues, we'll let you know via the pull request so you can fix them.
 
