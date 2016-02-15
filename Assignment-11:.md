@@ -9,7 +9,7 @@
 _Let's check the live page again to make sure our map marker displays on the map._
 
 ####The Article body (`div type="article"`)
-* The `div type="article"` section is where the text of your annotation will go. You probably haven't finished this yet, so this is something you will add later on your own. For now, you can fill in some placeholder text.
+The `div type="article"` section is where the text of your annotation will go. You probably haven't finished this yet, so this is something you will add later on your own. For now, you can fill in some placeholder text.
 
 Since you will be adding larger bits of text, you want to be very careful about copying and pasting your work. This can corrupt the .xml file and break your site - if this happens, you may need to start again! See 
 * Save the text of your annotation as a plain text file (.txt).
