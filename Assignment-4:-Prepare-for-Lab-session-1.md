@@ -1,3 +1,5 @@
+_Due **before class** on Thursday, Feb. 18, 2016_
+
 ####Explore the GitHub repository
 * https://github.com/CityStoriesUCLA/lyricalmap
 * Find the `articles` directory. This is where you will put your .xml document (your encoded essay). Go ahead and click on the `lyricalmap.xml` article. This is how our encoded documents will look - don't worry, we have a template for you! but we'll get to that later...
