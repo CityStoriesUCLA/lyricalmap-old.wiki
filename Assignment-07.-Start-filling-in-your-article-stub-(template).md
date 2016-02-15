@@ -1,4 +1,4 @@
-##Adding new content to your article
+####Adding new content to your article
 Whenever you want to add new content or edit your existing content, you'll need to use the **Edit** mode.
 * Navigate to the .xml file for your article in the `articles` directory.
 * Click on the .xml file to open it.
@@ -7,7 +7,7 @@ Whenever you want to add new content or edit your existing content, you'll need 
 * Make any changes / additions to your .xml file.
 * When you are ready, scroll down to the bottom of the page, make sure "Commit directly to the gh-pages" branch is selected, then click on the "Commit changes" button.
 
-##Filling in the template
+####Filling in the template
 We are going to fill in some of your content here in class to get you started. 
 
 ####The metadata (`<teiHeader>`)
