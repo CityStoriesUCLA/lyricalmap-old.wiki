@@ -35,4 +35,4 @@ Thursday, Feb. 18
 Tuesday, Feb. 23
 * _In class (Lab session 2):_
    * Review images, pull requests, etc.
-   * [Assignment 11: map marker, article body, finishing up content]()
+   * [Assignment 11: Map Marker and Article Body](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-11:-Map-Marker-and-Article-Body)
