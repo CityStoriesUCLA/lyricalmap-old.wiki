@@ -26,7 +26,7 @@ Thursday, Feb. 18
 * _In class (Lab session 1):_
    * [Assignment 5: Setting up your GitHub repository](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-05.-Setting-up-your-GitHub-repository)
    * [Assignment 6: Preparing your article stub](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-06:-Preparing-your-article-stub)
-   * [Assignment 7: Filling in your article stub (template)](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-07.-Filling-in-your-article-stub-(template)) authors, collection name, citation, image (title, creator, date)
+   * [Assignment 7: Start filling in your article stub (template)](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-07.-Start-filling-in-your-article-stub-(template))
    * [Assignment 8: Submit your work with a "Pull Request"](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-08.-Submit-your-work-with-a-%22Pull-Request%22)
 * _Homework: due Tuesday, Feb. 23_
    * [Assignment 9: The Map Marker worksheet]()
