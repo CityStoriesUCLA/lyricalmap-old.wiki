@@ -1,6 +1,6 @@
 Before you submit your site, you'll want to review it on your live site and make sure everything looks good.
 
-##View your site with your completed article
+##View your live site
 * Remember, you can view your project website from the "Settings" menu.
 * Just click on "Settings" in the right column, scroll down to the GitHub Pages box, and click on the link to your published site.
 * Does your site still load? You should see a map with a blue title page area. 
