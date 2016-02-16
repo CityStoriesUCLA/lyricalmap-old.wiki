@@ -33,7 +33,7 @@ Thursday, Feb. 18
    * [Assignment 8: Submit your work with a "Pull Request"](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-08.-Submit-your-work-with-a-%22Pull-Request%22)
 * _Homework: due Tuesday, Feb. 23_
    * [Assignment 9: The Map Marker worksheet](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-09.-The-Map-Marker-worksheet)
-   * [Assignment 10: Continue adding content to article](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-10:-Continue-adding-content-to-article)
+   * [Assignment 10: Complete the teiHeader, bibliography, and image sections](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-10:-Complete-the-teiHeader,-bibliography,-and-image-sections)
    * Check in with **Slack** at least once a day for feedback and messages!
 
 Tuesday, Feb. 23
