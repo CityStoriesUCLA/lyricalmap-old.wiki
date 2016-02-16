@@ -26,7 +26,7 @@ Tuesday, Feb. 16
    * Check in with **Slack** at least once a day for feedback and messages!
 
 Thursday, Feb. 18
-* _In class (Lab session 1):_
+* _In class (Lab session 1 - **Location: Powell Library, 320 C**):_
    * [Assignment 5: Setting up your GitHub repository](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-05.-Setting-up-your-GitHub-repository)
    * [Assignment 6: Preparing your article stub](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-06:-Preparing-your-article-stub)
    * [Assignment 7: Start filling in your article stub (template)](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-07.-Start-filling-in-your-article-stub-(template))
@@ -37,9 +37,13 @@ Thursday, Feb. 18
    * Check in with **Slack** at least once a day for feedback and messages!
 
 Tuesday, Feb. 23
-* _In class (Lab session 2):_
+* _In class (Lab session 2 - **Location: Powell Library, 320B**):_ 
    * Review images, pull requests, etc.
    * [Assignment 11: Map Marker and Article Body](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-11:-Map-Marker-and-Article-Body)
 * _Homework: due ?????_
    * Complete your article .xml file, check over your work and your live site to make sure everything is displaying correctly, then submit your final "[Pull Request](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-08.-Submit-your-work-with-a-%22Pull-Request%22)"! **Do not wait until the last minute.** You will likely experience issues (both technical and editorial) and will need time to edit, troubleshoot, and/or receive help.
    * Check in with **Slack** at least once a day for feedback and messages!
+
+Thursday, Mar. 10
+* _In class (Presentations - **Location: YRL Laboratory for Digital Cultural Heritage**):_
+   * Group presentations and reveal of your final project! 
