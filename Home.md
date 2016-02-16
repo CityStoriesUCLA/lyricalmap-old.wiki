@@ -7,6 +7,7 @@ Tuesday, Feb. 9
    * Introduction to the project, Image Worksheet and Assignment Guide
 * _Homework: due Thursday, Feb. 11_ 
    * [Assignment 1: Preparations](https://github.com/CityStoriesUCLA/lyricalmap/wiki/Assignment-01.-Preparations)
+   * Check in with **Slack** at least once a day for feedback and messages!
 
 Thursday, Feb. 11
 * _In class (visit with Archives & Special Collections):_ 
