@@ -48,7 +48,7 @@ Thursday, Mar. 3
 * **Final annotations due**
 
 Tuesday, Mar. 8
-* **Completed article and pull requests due**. _*Please submit earlier in case you need to edit or fix and errors!_
+* **Completed article and pull requests due**. _*Please submit earlier in case you need to edit or fix any errors!_
 
 Thursday, Mar. 10
 * _In class (Presentations - **Location: YRL Laboratory for Digital Cultural Heritage**):_
