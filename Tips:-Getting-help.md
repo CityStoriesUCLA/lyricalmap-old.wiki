@@ -4,5 +4,5 @@ Need extra help with your project site? There are several ways you can get help 
 
 2. Ask Dawn or Andy directly via Slack. You can direct message Dawn (dchildress) or Andy (arutkowski), or mention them in any channel using `@dchilress` and `@arutkowski`.
 
-3. Stop by our open lab session. Dawn and Andy will offer two open lab sessions in the **YRL Scholarly Innovation Lab** (in the Research Commons) where you can get help with your GitHub repository; encoding your text, map points, or images; or submitting your finished site: **Wednesday, March 2, 2:00-3:30** and **Thursday, March 3, 2:00-3:30**.
+3. Stop by our open lab session. Dawn and Andy will offer two open lab sessions in the **YRL Scholarly Innovation Lab** (in the Research Commons) where you can get help with your GitHub repository; encoding your text, map points, or images; or submitting your finished site: **Tuesday, Mar. 1, 12:30-1:30, **Wednesday, March 2, 2:00-3:30** and **Thursday, March 3, 3:15-4:00**.
 
