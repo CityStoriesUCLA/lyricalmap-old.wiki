@@ -17,7 +17,8 @@ trumbo2.jpg… You can view the naming format of the existing images here for re
 ####Upload your images
 * To add your images to your GitHub repository, navigate to the `images` directory, then simply drag the image(s) into the file list. (https://github.com/blog/2105-upload-files-to-your-repositories)
 * FYI: the "Upload Files" button did not work as well as the drag and drop method for me.
+* Navigate back to your `images` folder to verify that your new images are there and that you can see them.
 
 ####Submit your work
 * Once you've completed the image work above, send a chat message via **Slack** in the **#assignment3 channel**
-* Please include your group number and or team name, the **image file name** of your first image (i.e. trumbo1.jpg), and a "**Direct Link**" to one of your images
+* Please include your group number and or team name, the **image file name** of your first image (i.e. trumbo1.jpg).
