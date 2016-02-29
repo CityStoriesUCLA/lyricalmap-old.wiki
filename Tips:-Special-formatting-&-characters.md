@@ -8,6 +8,6 @@ In this project, you might italicize for two reasons: titles and foreign words. 
 
 **Hyperlinks**
 
-In your bibliography, you may want to provide a link to the source if it is available online. To do this, encode the title of the work as a link like so: 
+In your bibliography, you may want to provide a link to the source if it is available online. To do this, encode the title of the work as a link using the `<ref>` tag like so: 
 
-`<bibl>``<ref type="url" target="http://www.registrar.ucla.edu/archive/catalog/1892-93catalog.pdf">`Tenth Annual Catalogue of the State Normal School`</ptr>`. Sacramento: State Office, 1892. `<bibl>`
+`<bibl>``<ref type="url" target="http://www.registrar.ucla.edu/archive/catalog/1892-93catalog.pdf">`Tenth Annual Catalogue of the State Normal School`</ref>`. Sacramento: State Office, 1892. `<bibl>`
